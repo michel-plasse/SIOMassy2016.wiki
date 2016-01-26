@@ -1,3 +1,5 @@
+# Un formateur peut créer un projet multi-équipes
+
 ## Scénario
 _En tant que formateur,
 je peux créer un projet multi-équipes,
