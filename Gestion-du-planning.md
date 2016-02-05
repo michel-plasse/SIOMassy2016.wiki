@@ -85,4 +85,6 @@ Gestion des conflits :
 ## Tâches à réaliser
 1. Faire le programme.
 2. Boire une mousse.
+3. Mettre son string leopard
+4. sculpter la fumée
 3. Se reposer.
