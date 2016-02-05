@@ -16,6 +16,6 @@ Mettre ici un sommaire des scénarios utilisateurs (fonctionnalité) avec lien v
 8. Les notes sur mobile
 9. Gestion des notes 
 10. Suggestion de saisie de l’adresse
-11-Produire les feuilles de présence
-12-Forum sur mobile 
-13-Les évaluations à venir
+11. Produire les feuilles de présence
+12. Forum sur mobile 
+13. Les évaluations à venir
