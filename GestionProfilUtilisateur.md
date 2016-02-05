@@ -13,6 +13,10 @@ En tant que membre, je peux gérer mes informations personnelles et accéder à 
 9. Le membre peut modifier un ou plusieurs informations à la fois.
 10. Après chaque modification, le membre est redirigé vers son profil à jour.
 
-
-
 ## Liste des tâches
+1. Créer une procédure stockée qui crée et initialise les tables membre, session, formation et candidature
+Créer 4 classes de DAO (membre,formation, session, candidature)
+Créer les classes de test des DAO
+Créer 4 beans (personne,formation, session, candidature)
+Créer la servlet GestionProfil
+Créer les jsp : MonProfil et ModifierProfil
