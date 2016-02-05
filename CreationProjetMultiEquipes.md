@@ -22,3 +22,4 @@ A faire | En cours | Terminée
 ------------ | ------------- | -------------
 Créer la database |    x |
 Créer la DAO |  |
+Créer la servlet
