@@ -1,20 +1,12 @@
-# Un formateur peut créer un projet multi-équipes
+# permettre à l'administration de gérer les candidatures 
 
 ## Scénario
-_En tant que formateur,
-je peux créer un projet multi-équipes,
-si bien que j'ai une vue centralisée et contrôlée des équipes et de l'avancement._
+     En tant qu'administrateur je peux gérer les candidatures si bien que j'en ai une vision globale à tout moment.
 
 ## Tests fonctionnels
-1.	Le formateur doit être connecté pour pouvoir créer un projet.
-2.	Seulement les formateurs peuvent créer des projets 
-3.	Il y a une date butoir (deadline) 
-4.	Les champs(le nom du projet, le responsable (formateur), date de création, date de fin, la description, le projet      est associé à une session de formation
-5.	Le formateur peut voir le projet avec les équipes et les stagiaires que n'ont pas une équipe.
-6.	Un projet appartient à une classe
-7.	un formateur peut avoir plusieurs projets
-8.	la date butoir doit être supérieure à la date de création du projet
-9.	La date de création est imposée par le système 
+1.	A l'affichage, la liste des sessions et des candidatures associées sont garanties à jour.
+2.	Au moment de la validation ou du refus des candidatures, une mise à jour des sessions et des candidatures est effectuée (éviter d'inscrire un candidat dans une session qui n'existe plus, s'assurer que le candidat inscrit ne s'est pas désisté entre-temps.). 
+3.	Si à la validation des candidatures, le nombre d'inscrits dépasse le nombre de places maximum de la session, l'inscription est bloquée. Un message d'alerte s'affiche et informe l'administrateur que les inscriptions en excès sont basculées sur liste d'attente.
 
 
 ## Tâches à réaliser
