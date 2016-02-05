@@ -4,7 +4,7 @@ Editer les bulletins de notes :
 En tant que formateur ou administration
 Je peux éditer les bulletins de notes
 Si bien que je n’ai pas à le faire manuellement
-
+<br>
 
 # Tests fonctionnels:
 <ul>
@@ -17,16 +17,19 @@ Si bien que je n’ai pas à le faire manuellement
 <li>	L’administration peut visualiser le bulletin de chaque stagiaire</li>
 <li>	Pour chaque stagiaire, le nom, le prénom, l’adresse postale, la session de formation, le bilan ainsi que l’adresse                    du lieu de formation doit être indiqué</li>
 </ul>
+<br>
 
 
 
 # Tâches à faire pour EDITER LES BULLETINS :
 
-<ul><li>Création Jsp : <li>- saisir les commentaires</li>
-                       <li>-éditer les bulletins</li></li>
+<ul><li>Création Jsp : <li>saisir les commentaires</li>
+                       <li>éditer les bulletins</li></li>
+<br>
 
 <li>Création servlet « bulletinServlet »</li>
 <li>Création DAO « bulletinDAO » </li>
+<br>
 <li>Création bean :</li>
 <li>•	Nom</li>
 <li>•	Prénom</li>
@@ -39,6 +42,7 @@ Si bien que je n’ai pas à le faire manuellement
 <li>•	Moyenne de la classe</li>
 <li>•	Moyenne min de la classe</li>
 <li>•	Moyenne max de la classe</li>
+<br>
 <li>Création de la table « commentaire », « moyenne par élève et par module », « moyenne min de la classe » et « moyenne max de la classe ».</li>
 </ul>
 
