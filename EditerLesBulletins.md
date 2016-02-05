@@ -1,6 +1,6 @@
 # Scénario utilisateur:
 
-Editer les bulletins de notes :
+Editer les bulletins de notes :<br>
 En tant que formateur ou administration<br>
 Je peux éditer les bulletins de notes<br>
 Si bien que je n’ai pas à le faire manuellement<br>
