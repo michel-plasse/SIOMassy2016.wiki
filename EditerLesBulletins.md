@@ -29,6 +29,9 @@ Si bien que je n’ai pas à le faire manuellement<br>
 
 <li>Création servlet « bulletinServlet »</li>
 <li>Création DAO « bulletinDAO » </li>
+
+
+
 <br>
 <li>Création bean :</li>
 <li>•	Nom</li>
