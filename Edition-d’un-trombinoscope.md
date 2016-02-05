@@ -5,7 +5,7 @@
 ### Si bien que les formateurs et l’administration peuvent reconnaitre et nommer  chaque stagiaire et ont la possibilité d’envoyer des mails groupés et/ou individuels aux stagiaires
 
 # Tests fonctionnels  pour LE TROMBINOSCOPE :
-### •	### Le formateur ou le personnel d’administration doit être connecté pour pouvoir éditer un trombinoscope
+### •	Le formateur ou le personnel d’administration doit être connecté pour pouvoir éditer un trombinoscope
 ### •	Chaque stagiaire doit avoir le nom, le prénom, une photo, une adresse mail et son numéro de téléphone 
 ### •	Avoir le titre de la session de formation avec les dates de la session
 ### •	Avoir un trombinoscope par session
