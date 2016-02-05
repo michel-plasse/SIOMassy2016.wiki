@@ -1,7 +1,7 @@
 # permettre à l'administration de gérer les candidatures 
 
 ## Scénario
-     En tant qu'administrateur je peux gérer les candidatures si bien que j'en ai une vision globale à tout moment.
+  En tant qu'administrateur je peux gérer les candidatures si bien que j'en ai une vision globale à tout moment.
 
 ## Tests fonctionnels
 1.	A l'affichage, la liste des sessions et des candidatures associées sont garanties à jour.
