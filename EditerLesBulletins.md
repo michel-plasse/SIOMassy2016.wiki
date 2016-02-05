@@ -8,26 +8,25 @@ Si bien que je n’ai pas à le faire manuellement
 
 # Tests fonctionnels:
 <ul>
-<li>Je dois être connecté pour pouvoir visualiser les notes</li>
-
-•	
-•	Pour chaque stagiaire, il faut autant de lignes que de modules qu’il suit
-•	La moyenne de la classe doit être inscrite pour chaque stagiaire (moyenne + notes max + note min
-•	Les modules sont affichés par ordre alphabétique avec le nom des formateurs qui les enseignent
-•	Un formateur ne peut rajouter un commentaire seulement pour les modules qu’il enseigne.
-•	Un bulletin fait suite à la création d’un bilan
-•	L’administration peut visualiser le bulletin de chaque stagiaire
-•	Pour chaque stagiaire, le nom, le prénom, l’adresse postale, la session de formation, le bilan ainsi que l’adresse                   du lieu de formation doit être indiqué
+<li>Je dois être connecté pour pouvoir visualiser les notes</li>	
+<li>	Pour chaque stagiaire, il faut autant de lignes que de modules qu’il suit</li>
+<li>	La moyenne de la classe doit être inscrite pour chaque stagiaire (moyenne + notes max + note min</li>
+<li>	Les modules sont affichés par ordre alphabétique avec le nom des formateurs qui les enseignent</li>
+<li>	Un formateur ne peut rajouter un commentaire seulement pour les modules qu’il enseigne.</li>
+<li>	Un bulletin fait suite à la création d’un bilan</li>
+<li>	L’administration peut visualiser le bulletin de chaque stagiaire</li>
+<li>	Pour chaque stagiaire, le nom, le prénom, l’adresse postale, la session de formation, le bilan ainsi que l’adresse                    du lieu de formation doit être indiqué</li>
+</ul>
 
 
 
 # Tâches à faire pour EDITER LES BULLETINS :
 
-•	Création Jsp : - saisir les commentaires
-                       -éditer les bulletins
+<ul><li>Création Jsp : <li> - saisir les commentaires</li>
+                   <li>-éditer les bulletins</li></li>
 
-•	Création servlet « bulletinServlet »
-•	Création DAO « bulletinDAO » 
+•	<li>Création servlet « bulletinServlet »</li>
+•	<li>Création DAO « bulletinDAO » </li>
 •	Création bean :
 •	Nom
 •	Prénom
