@@ -16,7 +16,6 @@ Si bien que Agriotes n’a pas à recevoir physiquement les candidats pour une c
 
 
 ## Tâches à réaliser
-1. Mon modele MVC pour la fonctionnalité Candidature :
 
 Contrôleur : 
 choix de formation (doGet),request=l’utilisateur souhaite avoir acces a la page html pour candidater. La servlet renvoie vers la page du choix de formation (choixFormation.jsp).
