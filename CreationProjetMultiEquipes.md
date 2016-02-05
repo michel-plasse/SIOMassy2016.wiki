@@ -20,5 +20,5 @@ si bien que j'ai une vue centralisée et contrôlée des équipes et de l'avance
 ## Tâches à réaliser
 A faire | En cours | Terminée
 ------------ | ------------- | -------------
-Créer la datebase | Content from cell 2 |
+Créer la datebase |  |
 Créer la DAO |  |
