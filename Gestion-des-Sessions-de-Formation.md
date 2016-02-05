@@ -18,6 +18,6 @@ si bien qu'à tout moment je peux créer des sessions et vérifier le nombre de 
 1. Création bean : Intitulé, date de début, date de fin, nombre de places, nombre d'inscrits
 
 ## Dans la base de données
-### Dans la table Session de formation : 
+#### Table Session de formation : 
 1. lors de la création d’une session : Ajout de l’intitulé de la formation, date de début et fin et nombre de places maximum. Initialisation du nombre de candidats à 0 
 1. lors de l’affichage de la liste des sessions : lecture de tous les champs de la table
