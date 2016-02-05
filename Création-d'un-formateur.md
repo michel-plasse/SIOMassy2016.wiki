@@ -6,5 +6,8 @@ En tant qu'Administration je peux créer et enregistrer un formateur si bien que
 	1. Le nom, le prénom et l'email sont obligatoires
 	2. Les compétences peuvent être renseignées sous forme libre (champ texte)
 	3. Mail de confirmation avec lien vers le profil qui donne le login et le mot passe pour la consultation et la validation du profil créé.
-	4. Lien vers son site personnel optionnel
-	5. Si déjà membre il est ajouté à la table.
+	4. Lien vers son site personnel optionnel.
+
+# Tâches à réalisées
+- Ajouter une table Formateur à la Bdd
+- Si le formateur est déjà un membre alors il faut l'ajouter
