@@ -1,6 +1,6 @@
 # scénario utilisateur:
-### ### Scénario utilisateur :
-### En tant que personnel administratif ou formateur 
+### Scénario utilisateur :
+ En tant que personnel administratif ou formateur 
 ### Je peux sortir un trombinoscope des stagiaires en fonction de la formation et de la session de formation
 ### Si bien que les formateurs et l’administration peuvent reconnaitre et nommer  chaque stagiaire et ont la possibilité d’envoyer des mails groupés et/ou individuels aux stagiaires
 
