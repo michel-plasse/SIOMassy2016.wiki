@@ -40,4 +40,5 @@ Si bien que je n’ai pas à le faire manuellement
 •	Moyenne min de la classe
 •	Moyenne max de la classe
 •	<li>Création de la table « commentaire », « moyenne par élève et par module », « moyenne min de la classe » et « moyenne max de la classe ».</li>
+</ul>
 
