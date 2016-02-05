@@ -10,12 +10,11 @@
 4. Pour chaque candidat sera affiché, le nom, le prénom, et l’état de la candidature pour une formation donnée.
 5. Une candidature non encore traitée est par défaut « en attente de traitement ».
 6. Il est possible de valider ou de refuser plusieurs candidatures à la fois.
-
-7.Si à la validation des candidatures, le nombre d'inscrits dépasse le nombre de places maximum de la session, l'inscription est bloquée.
-8.Un message d'alerte s'affiche et informe l'administrateur du nombre d’inscriptions en excès et de leur basculement sur liste d'attente.
-9.Après chaque traitement, l’administrateur est redirigé vers la liste des sessions avec le nombre d’admis à jour.
-10.Pour chaque session, les candidats qui se sont désistés sont encore dans la liste, mais grisés. Il est impossible de les traiter.
-11.A chaque désistement, le premier de la liste d’attente est automatiquement accepté dans la session.
+7. Si à la validation des candidatures, le nombre d'inscrits dépasse le nombre de places maximum de la session, l'inscription est bloquée.
+8. Un message d'alerte s'affiche et informe l'administrateur du nombre d’inscriptions en excès et de leur basculement sur liste d'attente.
+9. Après chaque traitement, l’administrateur est redirigé vers la liste des sessions avec le nombre d’admis à jour.
+10. Pour chaque session, les candidats qui se sont désistés sont encore dans la liste, mais grisés. Il est impossible de les traiter.
+11. A chaque désistement, le premier de la liste d’attente est automatiquement accepté dans la session.
 
 
 
