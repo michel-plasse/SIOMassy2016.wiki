@@ -22,23 +22,23 @@ Si bien que je n’ai pas à le faire manuellement
 
 # Tâches à faire pour EDITER LES BULLETINS :
 
-<ul><li>Création Jsp : - saisir les commentaires
-                       -éditer les bulletins</li>
+<ul><li>Création Jsp : <li>- saisir les commentaires</li>
+                       <li>-éditer les bulletins</li></li>
 
-•	<li>Création servlet « bulletinServlet »</li>
-•	<li>Création DAO « bulletinDAO » </li>
-•	<li>Création bean :</li>
-•	Nom
-•	Prénom
-•	Adresse
-•	Module
-•	Formateur
-•	Notes
-•	Commentaires
-•	Moyenne de l’élève
-•	Moyenne de la classe
-•	Moyenne min de la classe
-•	Moyenne max de la classe
-•	<li>Création de la table « commentaire », « moyenne par élève et par module », « moyenne min de la classe » et « moyenne max de la classe ».</li>
+<li>Création servlet « bulletinServlet »</li>
+<li>Création DAO « bulletinDAO » </li>
+<li>Création bean :</li>
+<li>•	Nom</li>
+<li>•	Prénom</li>
+<li>•	Adresse</li>
+<li>•	Module</li>
+<li>•	Formateur</li>
+<li>•	Notes</li>
+<li>•	Commentaires</li>
+<li>•	Moyenne de l’élève</li>
+<li>•	Moyenne de la classe</li>
+<li>•	Moyenne min de la classe</li>
+<li>•	Moyenne max de la classe</li>
+<li>Création de la table « commentaire », « moyenne par élève et par module », « moyenne min de la classe » et « moyenne max de la classe ».</li>
 </ul>
 
