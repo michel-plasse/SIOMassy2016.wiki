@@ -15,7 +15,7 @@ si bien que mes données sont sécurisées._
 
 
 ## Tâches à réaliser
-1. Création Jsp : connexion, profil
+1. Création Jsp : index, profil
 1. Création servlet "ConnexionServlet"
 1. Création DAO  "ConnexionDAO" 
 1. Création bean : login, password, nom, prenom, adresse, codePostal, mail, tel
