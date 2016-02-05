@@ -83,4 +83,6 @@ Gestion des conflits :
 *    Exportation du calendrier au format iCal ?
 
 ## Tâches à réaliser
-1. etc.
+1. Faire le programme.
+2. Boire une mousse.
+3. Se reposer.
