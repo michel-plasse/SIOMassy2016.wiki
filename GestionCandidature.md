@@ -4,11 +4,18 @@
   En tant qu'administrateur je peux gérer les candidatures si bien que j'en ai une vision globale à tout moment.
 
 ## Tests fonctionnels
-1. A l'affichage, la liste des sessions et des candidatures associées sont garanties à jour.
-2. Au moment de la validation ou du refus des candidatures, une mise à jour des sessions et des candidatures est effectuée (éviter d'inscrire un candidat dans une session qui n'existe plus, s'assurer que le candidat inscrit ne s'est pas désisté entre-temps.). 
-3. Il n'est pas possible d'inscrire un candidat dans une session qui n'existe plus.
-4. Il n'est pas possible d'inscrire un candidat qui s'est désisté.
-5. Si à la validation des candidatures, le nombre d'inscrits dépasse le nombre de places maximum de la session, l'inscription est bloquée. Un message d'alerte s'affiche et informe l'administrateur que les inscriptions en excès sont basculées sur liste d'attente.
+1. A l'affichage, la liste des sessions et des candidatures associées sont ordonnées et garanties à jour.
+2. Pour chaque session, le nombre de candidats déjà admis est affiché. A défaut, « aucun stagiaire admis dans cette session ».
+3. Pour chaque session, les candidatures sont triées du plus ancien au plus récent.
+4. Pour chaque candidat sera affiché, le nom, le prénom, et l’état de la candidature pour une formation donnée.
+5. Une candidature non encore traitée est par défaut « en attente de traitement ».
+6. Il est possible de valider ou de refuser plusieurs candidatures à la fois.
+7.Si à la validation des candidatures, le nombre d'inscrits dépasse le nombre de places maximum de la session, l'inscription est bloquée.
+8.Un message d'alerte s'affiche et informe l'administrateur du nombre d’inscriptions en excès et de leur basculement sur liste d'attente.
+9.Après chaque traitement, l’administrateur est redirigé vers la liste des sessions avec le nombre d’admis à jour.
+10.Pour chaque session, les candidats qui se sont désistés sont encore dans la liste, mais grisés. Il est impossible de les traiter.
+11.A chaque désistement, le premier de la liste d’attente est automatiquement accepté dans la session.
+
 
 
 ## Tâches à réaliser
