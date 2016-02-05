@@ -7,8 +7,10 @@ Si bien que je n’ai pas à le faire manuellement
 
 
 # Tests fonctionnels:
+<ul>
+<li>Je dois être connecté pour pouvoir visualiser les notes</li>
 
-•	Je dois être connecté pour pouvoir visualiser les notes
+•	
 •	Pour chaque stagiaire, il faut autant de lignes que de modules qu’il suit
 •	La moyenne de la classe doit être inscrite pour chaque stagiaire (moyenne + notes max + note min
 •	Les modules sont affichés par ordre alphabétique avec le nom des formateurs qui les enseignent
