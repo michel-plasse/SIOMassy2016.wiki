@@ -1,6 +1,5 @@
 # Scénario utilisateur:
 
-Editer les bulletins de notes :<br>
 En tant que formateur ou administration<br>
 Je peux éditer les bulletins de notes<br>
 Si bien que je n’ai pas à le faire manuellement<br>
@@ -16,6 +15,7 @@ Si bien que je n’ai pas à le faire manuellement<br>
 <li>	Un bulletin fait suite à la création d’un bilan</li>
 <li>	L’administration peut visualiser le bulletin de chaque stagiaire</li>
 <li>	Pour chaque stagiaire, le nom, le prénom, l’adresse postale, la session de formation, le bilan ainsi que l’adresse                    du lieu de formation doit être indiqué</li>
+<li>	Les notes proviennent des évaluations</li>
 </ul>
 <br>
 
