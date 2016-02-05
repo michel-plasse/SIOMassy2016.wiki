@@ -23,7 +23,7 @@ Si bien que je n’ai pas à le faire manuellement
 # Tâches à faire pour EDITER LES BULLETINS :
 
 <ul><li>Création Jsp : - saisir les commentaires
-                       -éditer les bulletins
+                       -éditer les bulletins</li>
 
 •	<li>Création servlet « bulletinServlet »</li>
 •	<li>Création DAO « bulletinDAO » </li>
