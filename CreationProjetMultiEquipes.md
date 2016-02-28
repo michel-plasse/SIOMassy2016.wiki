@@ -21,7 +21,7 @@ si bien que j'ai une vue centralisée et contrôlée des équipes et de l'avance
 A faire | En cours | Terminée
 ------------ | ------------- | -------------
 Création de projetNouveau.jsp| X|
-Créer la servlet |   |
+Créer la servlet |  X |
 Créer la DAO |  |
 Création de la classe ProjetCreation| |
 Création de tests fonctionnels | |
