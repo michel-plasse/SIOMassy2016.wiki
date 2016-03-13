@@ -15,6 +15,7 @@ si bien que j'ai une vue centralisée et contrôlée des équipes et de l'avance
 7.	un formateur peut avoir plusieurs projets
 8.	la date butoir doit être supérieure à la date de création du projet
 9.	La date de création est imposée par le système 
+10.     La date de Création doit être supérieur à la de de début de la formation et la date de fin de projet doit etre avant la date de fin de la session
 
 
 ## Tâches à réaliser
