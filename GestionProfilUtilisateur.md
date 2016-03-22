@@ -2,16 +2,17 @@
 En tant que membre, je peux gérer mes informations personnelles de sorte que l'administration n'aura pas à s'en occuper.
 
 ## Tests fonctionnels
-1. A chaque membre inscrit, un profil.
-2. Un membre ne peut accéder à son profil que s'il est connecté. 
-3. S'il ne l'est pas, un lien vers la connexion lui est proposé
-4. La mise à jour du profil après modification est immédiate.
-5. Le profil diffère selon le statut du membre
-6. Pour les candidats, les états des candidatures sont garantis à jour.
-7. Pour les candidats les candidatures sont triées du plus récent au plus ancien.
-8. Pour les candidats, une candidature non traitée est par défaut sur « en attente de traitement ».
-9. Le membre peut modifier un ou plusieurs informations à la fois.
-10. Après chaque modification, le membre est redirigé vers son profil à jour.
+1. Tout utilisateur inscrit dispose d'un espace de gestion de ses informations personnelles.
+2. L'utilisateur ne peut accéder à ses informations personnelles que s'il est connecté. 
+3. La mise à jour du profil après modification est immédiate.
+4. Le membre peut choisir de modifier un ou plusieurs informations à la fois.
+5. Toute information nouvelle saisie est contrôlée. Exemple : le nouveau login ne sera validée que si sa syntaxe
+   correspond à l'expression régulière associée dans la classe de contrôle.
+6. A chaque fois qu'une donnée est invalide, un message notifiant la nature de l'erreur apparaît en bas du champ
+   du champ de saisie concerné. Exemple: Si le champ login est vide, sera affiché "ce champ est obligatoire". Si
+   la donnée entrée n'est pas une adresse mail, sera affiché "Veuillez saisir une adresse mail valide".             
+7. Après chaque modification, le membre est redirigé vers son profil mis à jour.
+
 
 ## Liste des tâches
 1. Créer une procédure stockée qui crée et initialise les tables membre, session, formation et candidature
