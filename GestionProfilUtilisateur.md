@@ -15,10 +15,10 @@ En tant que membre, je peux gérer mes informations personnelles de sorte que l'
 
 ## Liste des tâches
 1. Créer une procédure stockée qui crée et initialise les tables membre, session, formation et candidature
-2.Créer une classe de DAO (peronne)
-3.Créer la classe de test de la DAO
-4.Créer 2 beans (personne et adresse). Une personne a une adresse(agrégation).
-5.Créer 3 classes de contrôle: une pour le bean Personne, une autre pour Adresse, une Générale dans laquelle 
-  seront instanciéées les deux précédentes en static.     
-5.Créer la servlet modifierProfil
-6.Créer la JSP : Modifier mes informations personnelles
+2. Créer une classe de DAO (personne)
+3. Créer la classe de test de la DAO
+4. Créer 2 beans (personne et adresse). Une personne a une adresse(agrégation).
+5. Créer 3 classes de contrôle: une pour le bean Personne, une autre pour Adresse, une Générale dans laquelle 
+    seront instanciées les deux précédentes en static.     
+5. Créer la servlet modifierProfil
+6. Créer la JSP : Modifier mes informations personnelles
