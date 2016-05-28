@@ -11,6 +11,9 @@ si bien que moins de travaille pour le formateur
 3.	Le créateur peut rajouter des membres à l'équipe 
 4.	La date de création est imposée par le système
 5.	Un message de confirmation après la création d'équipe.
+
+***
+
 ## Tâches à réaliser
 1.	DAO création d'équipe pour l'insertion dans la base de donnée
 1.	DAO ajout de membre pour l'insertion dans la base de donnée
